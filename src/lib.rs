@@ -1,0 +1,12 @@
+pub mod audio;
+pub mod config;
+pub mod executor;
+pub mod gemini;
+pub mod hotkey;
+pub mod logging;
+pub mod router;
+pub mod secrets;
+pub mod steam;
+pub mod stt;
+pub mod tts;
+pub mod ui;
